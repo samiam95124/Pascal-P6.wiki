@@ -23,7 +23,7 @@ Pascal-P6 is the next step beyond Pascal-P5. P6 is the place for all of the thin
 
 ### Language of P6
 
-P6 implements a language based on IOS 7185 called "Pascaline", named after the calculating machine Blaise Pascal was famous for inventing.
+P6 implements a language based on ISO 7185 called "Pascaline", named after the calculating machine Blaise Pascal was famous for inventing.
 
 http://www.standardpascal.com/pascaline.htm
 http://www.standardpascal.com/pascaline.pdf
