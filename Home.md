@@ -21,9 +21,9 @@ Pascal-P6 is the next step beyond Pascal-P5. P6 is the place for all of the thin
 * To also compile to a target machine, the 80386 (and perhaps other machines), as well as interpret.
 * To support language extensions.
 
-### Language of P6
+### Language of Pascal-P6
 
-P6 implements a language based on ISO 7185 called "Pascaline", named after the calculating machine Blaise Pascal was famous for inventing.
+Pascal-P6 implements a language based on ISO 7185 called "Pascaline", named after the calculating machine Blaise Pascal was famous for inventing.
 
 http://www.standardpascal.com/pascaline.htm
 http://www.standardpascal.com/pascaline.pdf
@@ -38,14 +38,15 @@ What Pascaline does is extend the array handling to cover dynamically created ar
 
 The basis for Pascaline is type safety/security (what has been derided as "Pascal as a B and D language" or "Bondage and Disclipline" language. However, type safety and security made a comeback with languages such as Java, C# (designed by the same author as Borland Pascal) and others. Thus, Pascaline is a type secure language that was always so, back through ISO 7185 Pascal.
 
-Brief history of Pascaline
+### Brief history of Pascaline
+
 in 1980, I created a Z80 compiler (with no specific name). It was ISO 7185 compliant, and added a series of file handling functions like assign, close, etc., and also modularity along the lines of C. Procedures and functions used the "external" word-symbol, and Pascal components such as procedures, functions, variables, etc., could be put into separately compiled files. This compiler was written in Z80 assembly language.
 
 In 1987, I started a second implementation on 80386 processors, entirely re-written in Pascal using the SVS 32 bit compiler (now defunct). This had the file handling of the old compiler, a new system of modular components, and variable length arrays. In 1993, that became operational. This was IP Pascal.
 
 In 2003, I created a new specification that used the existing language of IP Pascal and greatly extended it. This was implemented on IP Pascal, and became the basis of the Pascaline specification.
 
-### Implementation language of P6
+### Implementation language of Pascal-P6
 
 P6 is implemented in ISO 7185 Pascal. How is that possible? Actually most of the mechanics of a lanuguage, the storage allocation, the data manipulation, have little to do with the implementation language. Its a long tradition to write a new, extended version of an old language using the old implementation. Pascal itself was extended in this way.
 
@@ -58,7 +59,7 @@ See the file "the_p6_compiler" in several document formats for all information o
 
 ### Releases
 
-The procedure to distribute P6 is to zip up a "release" with a new version number. This will exist in the "files" tab/directory here on Sourceforge, as soon as we get a release worthy version (my decision). In the meantime, you can get a fileset from the code tree. Getting your code directly from GIT is essentially Alpha testing.
+The procedure to distribute Pascal-P6 is to zip up a "release" with a new version number. This exists in the "release" area here on Github. In the meantime, you can get a file set from the code tree. Getting your code directly from GIT is essentially Alpha testing.
 
 ### Goals of the project
 
