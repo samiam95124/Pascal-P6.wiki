@@ -18,8 +18,8 @@ https://github.com/samiam95124/Pascal-P5
 
 Pascal-P6 is the next step beyond Pascal-P5. P6 is the place for all of the things that didn't really belong in P5:
 
-To also compile to a target machine, the 80386 (and perhaps other machines), as well as interpret.
-To support language extensions.
+* To also compile to a target machine, the 80386 (and perhaps other machines), as well as interpret.
+* To support language extensions.
 
 ### Language of P6
 
