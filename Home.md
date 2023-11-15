@@ -72,3 +72,9 @@ The procedure to distribute Pascal-P6 is to zip up a "release" with a new versio
 ### Project Members:
 
 Scott Franco (admin)
+
+### Who am I?
+
+I'm Scott Franco, formerly Scott Moore (got married). I wrote my first compiler in about 1978, a basic compiler, at the tender age of 19. At that time, in the microprocessor industry, compiled languages were not widespread, but I was eager to get my hands on one. We programmed almost exclusively in assembly language. I asked one of the senior staff programmers what language he would prefer if he had a compiler, and he answered "Pascal", which was pretty new at that time.
+
+By 1980, I had my first Pascal compiler running, a Z80 (8 bit microprocessor) compiler. Since then I have worked on Pascal issues and compilers. This work slowed down in the early 1990's, because I used other's existing compilers, but came back in the late 1990's when ISO 7185 compilers began to disappear.
