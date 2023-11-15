@@ -1,4 +1,4 @@
-[[/manuals.jpg|Image of bound Pascal-P6 manuals]]
+[[manuals.jpg|Image of bound Pascal-P6 manuals]]
 
 ### Pascal-P6 Open source/Public domain project
 
