@@ -1,3 +1,5 @@
+![](https://github.com/samiam95124/Pascal-P6/blob/master/doc/manuals.png)
+
 ### Pascal-P6 Open source/Public domain project
 
 Please forgive the state of this project, it is under development
