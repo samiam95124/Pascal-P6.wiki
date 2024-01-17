@@ -1,4 +1,4 @@
-[[manuals.jpg|Image of bound Pascal-P6 manuals]]
+[[https://github.com/samiam95124/Pascal-P6/tree/master/doc/manuals.jpg|Image of bound Pascal-P6 manuals]]
 
 ### Pascal-P6 Open source/Public domain project
 
