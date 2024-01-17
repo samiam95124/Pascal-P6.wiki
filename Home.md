@@ -1,7 +1,3 @@
-![(https://github.com/samiam95124/Pascal-P6/tree/master/doc/manuals.png)]
-
-[[https://github.com/samiam95124/Pascal-P6/tree/master/doc/manuals.png|Image of bound Pascal-P6 manuals]]
-
 ### Pascal-P6 Open source/Public domain project
 
 Please forgive the state of this project, it is under development
