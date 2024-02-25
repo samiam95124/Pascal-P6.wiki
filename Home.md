@@ -1,4 +1,4 @@
-![](https://github.com/samiam95124/Pascal-P6/blob/master/doc/manuals.png)
+![](https://github.com/samiam95124/Pascal-P6/blob/master/doc/manuals.jpg)
 
 ![](https://github.com/samiam95124/Pascal-P6/blob/master/doc/pocket.jpg)
 
