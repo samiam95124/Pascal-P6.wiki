@@ -81,7 +81,7 @@ By 1980, I had my first Pascal compiler running, a Z80 (8 bit microprocessor) co
 
 ### Printed Manuals
 
-For anyone with the interest, I can provide a set of printed and perfect bound manuals, 8 1/2 by 11 inches. See the wiki for a photo. I use bound material here locally, and would be happy to provide manuals for others at my materials cost (non-profit). I used a calculation based on 3 cents per page, which many sources list as the net printing cost per page of black and white laser copy, considering paper, toner, printer maintenance, etc. There is also Cafe press perfect binding at 10 cents per page, in case you want to print and bind by an outside service[1].
+For anyone with the interest, I can provide a set of printed and perfect bound manuals, 9 by 7 inches. See the top of this page for a photo. I use bound material here locally, and would be happy to provide manuals for others at my materials cost (non-profit). I used a calculation based on 3 cents per page, which many sources list as the net printing cost per page of black and white laser copy, considering paper, toner, printer maintenance, etc. There is also Cafe press perfect binding at 10 cents per page, in case you want to print and bind by an outside service[1].
 
 The manuals shipped will be identical to the electronic copies in the archive at the time I receive the request. You can get as many versions as you want by reordering. I recommend waiting for new versions to come out.
 
@@ -103,3 +103,10 @@ Scott A. Franco
 San Jose, CA 95124
 
 The US postal service gives a special "medial mail" rate that is the same regardless of location in the USA (I suppose to encourage reading). For addresses outside the USA, please email me at [samiam@moorecad.com](mailto:samiam@moorecad.com) and given the destination address, and I will find a rate and reply with it.
+
+The pocket edition!
+
+![](https://github.com/samiam95124/Pascal-P6/blob/master/doc/pocket.jpg)
+
+[1] The covers, in 19x11 inches, are in the /doc directory as xxx_cover.docx. I use Microsoft word to print them.
+[2] I found estimates for cost per page of laser printout all over the map, from 1 to 10 cents. I choose what seemed like a reasonable average on the low side.
