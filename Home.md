@@ -78,3 +78,28 @@ Scott Franco (admin)
 I'm Scott Franco, formerly Scott Moore (got married). I wrote my first compiler in about 1978, a basic compiler, at the tender age of 19. At that time, in the microprocessor industry, compiled languages were not widespread, but I was eager to get my hands on one. We programmed almost exclusively in assembly language. I asked one of the senior staff programmers what language he would prefer if he had a compiler, and he answered "Pascal", which was pretty new at that time.
 
 By 1980, I had my first Pascal compiler running, a Z80 (8 bit microprocessor) compiler. Since then I have worked on Pascal issues and compilers. This work slowed down in the early 1990's, because I used other's existing compilers, but came back in the late 1990's when ISO 7185 compilers began to disappear.
+
+### Printed Manuals
+
+For anyone with the interest, I can provide a set of printed and perfect bound manuals, 8 1/2 by 11 inches. See the wiki for a photo. I use bound material here locally, and would be happy to provide manuals for others at my materials cost (non-profit). I used a calculation based on 3 cents per page, which many sources list as the net printing cost per page of black and white laser copy, considering paper, toner, printer maintenance, etc. There is also Cafe press perfect binding at 10 cents per page, in case you want to print and bind by an outside service[1].
+
+The manuals shipped will be identical to the electronic copies in the archive at the time I receive the request. You can get as many versions as you want by reordering. I recommend waiting for new versions to come out.
+
+The costs are:
+
+Cost of materials and shipping for Pascal-P6 manual set
+
+$6.92	Postage, media mail
+$1.34	Envelope
+808     Total pages in manual
+$0.03	Cost per page[2]
+$24.24	Total cost to print
+		
+$32.50	Total cost
+If you want a copy, please send a check for $32.50 to me, along with the USA based address they go to:
+
+Scott A. Franco
+1703 Zinnia Lane
+San Jose, CA 95124
+
+The US postal service gives a special "medial mail" rate that is the same regardless of location in the USA (I suppose to encourage reading). For addresses outside the USA, please email me at [samiam@moorecad.com](mailto:samiam@moorecad.com) and given the destination address, and I will find a rate and reply with it.
