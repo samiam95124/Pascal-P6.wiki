@@ -109,4 +109,5 @@ The pocket edition!
 ![](https://github.com/samiam95124/Pascal-P6/blob/master/doc/pocket.jpg)
 
 [1] The covers, in 19x11 inches, are in the /doc directory as xxx_cover.docx. I use Microsoft word to print them.
+
 [2] I found estimates for cost per page of laser printout all over the map, from 1 to 10 cents. I choose what seemed like a reasonable average on the low side.
