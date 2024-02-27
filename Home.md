@@ -96,13 +96,9 @@ $0.03	Cost per page[2]
 $24.24	Total cost to print
 		
 $32.50	Total cost
-If you want a copy, please send a check for $32.50 to me, along with the USA based address they go to:
+If you want a copy, please contact me at: samiam@moorecad.com
 
-Scott A. Franco
-1703 Zinnia Lane
-San Jose, CA 95124
-
-The US postal service gives a special "medial mail" rate that is the same regardless of location in the USA (I suppose to encourage reading). For addresses outside the USA, please email me at [samiam@moorecad.com](mailto:samiam@moorecad.com) and given the destination address, and I will find a rate and reply with it.
+The US postal service gives a special "medial mail" rate that is the same regardless of location in the USA (I suppose to encourage reading). For addresses outside the USA, please email me and given the destination address, and I will find a rate and reply with it.
 
 The pocket edition!
 
