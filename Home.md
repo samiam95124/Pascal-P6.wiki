@@ -89,6 +89,7 @@ The costs are:
 
 Cost of materials and shipping for Pascal-P6 manual set
 
+```
 $6.92	Postage, media mail
 $1.34	Envelope
 808     Total pages in manual
@@ -96,6 +97,7 @@ $0.03	Cost per page[2]
 $24.24	Total cost to print
 		
 $32.50	Total cost
+```
 
 If you want a copy, please contact me at: samiam@moorecad.com
 
