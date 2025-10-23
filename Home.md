@@ -73,7 +73,7 @@ The procedure to distribute Pascal-P6 is to zip up a "release" with a new versio
 
 Q. Is Pascal-P6  compatible with Borland Delphi?
 
-A. Pascal-P6 is the original compiler and language from 1973, Delphi was was created in 1983 and wasn't compatible with Pascal.
+A. Pascal-P6 is the original compiler and language from 1973, Delphi, or rather it's parent project Turbo Pascal, was was created in 1983 and wasn't compatible with Pascal.
 
 Q. Is Pascal-P6 compatible with FPC or Free Pascal?
 
