@@ -107,6 +107,14 @@ Q. How old is Pascaline?
 
 A. I created my first Pascal compiler in 1980 (yes, years before Turbo Pascal). The language Pascaline dates from that time, with major advances in 1995 and 2010.
 
+Q. What is the Pascal-P6 implementation langauge?
+
+A. Pascal-P6, and the entire Pascal-P series, is written in Pascal, with later Pascal-P6 adding extensions from Pascaline.
+
+Q. Will Pascal-P6 support other dialects? FPC or Delphi?
+
+A. In my opinion, GPC (GNU Pascal) was killed in part by trying to be everything to everyone, including supporting multiple dialects. The FPC and Delphi dialects are well covered by FPC and Delphi. The aim of those dialects was to combine Pascal with C. There is nothing wrong with that, but it is in opposition to type safety, and therefore in opposition to the ideas behind Pascal-P6 and Pascaline. The best advice I can give FPC and Delphi users is to use and enjoy FPC or Delphi.
+
 ### Project Members:
 
 Scott Franco (admin)
