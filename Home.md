@@ -93,7 +93,7 @@ A. Original Pascal was, and is, a very type secure language that lacks the type 
 
 Q. What are the major themes of Pascaliine?
 
-A. Pascaline addresses all of the original weaknesses of Pascal, such as reliance on fixed array sizes and lack of modularity. It adds emphasis on parallel tasking, classes, and a standard library reaching graphical presentation, networking and more. It does this by maintaining full compatibility with original Pascal and fully maintaining type security.
+A. Pascaline addresses all of the original weaknesses of Pascal, such as reliance on fixed array sizes and lack of modularity. It adds emphasis on parallel tasking, classes, and a standard library reaching graphical presentation, networking and more. It does this while maintaining full compatibility with original Pascal and fully maintaining type security.
 
 Q. What is the Pascal-P6 compiler?
 
