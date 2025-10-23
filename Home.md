@@ -72,28 +72,37 @@ The procedure to distribute Pascal-P6 is to zip up a "release" with a new versio
 ### FAQs
 
 Q. Is Pascal-P6  compatible with Borland Delphi?
+
 A. Pascal-P6 is the original compiler and language from 1973, Delphi was was created in 1983 and wasn't compatible with Pascal.
 
 Q. Is Pascal-P6 compatible with FPC or Free Pascal?
+
 A. Some part of it. FPC accepts programs from the ISO 7185 1983 Pascal standard with appropriate options.
 
 Q, How old is the language Pascal?
+
 A. The language originated in 1973, and was standardized by ISO 7185 in 1983.
 
 Q. Isn't the original language Pascal dead?
+
 A. Original, standard Pascal still had widespread support in commercial compilers up to about 1995. It was supported further by GPC (GNU Pascal) up to about 2010. It is true that commercial compiler support for the language fell off in about 1995, but then most commercial compilers for all languages stopped about that time, in preference to open source compilers.
 
 Q. Whats the major difference between original Pascal and the FPC/Delphi dialects?
+
 A. Original Pascal was, and is, a very type secure language that lacks the type casts and loose type conversions of FPC/Delphi. There is nothing wrong with that, but  FPC/Delphi became a mix of the Pascal and C languages. In later years, with the rise of Java, C#, and of late languages like Go, Rust and similar languages, type safety has had a renaissance, largely due to C and similar languages reputation for lack of such security.
 
 Q. What are the major themes of Pascaliine?
+
 A. Pascaline addresses all of the original weaknesses of Pascal, such as reliance on fixed array sizes and lack of modularity. It adds emphasis on parallel tasking, classes, and a standard library reaching graphical presentation, networking and more. It does this by maintaining full compatibility with original Pascal and fully maintaining type security.
 
 Q. What is the Pascal-P6 compiler?
+
 A. The Pascal-P6 compiler is the original compiler from Zurich in the 1970's extended to process the full Pascaline language.
 
 Q. How can you access C language routines in a language without C style typecasts?
+
 A. In other Pascal dialects, you are given a series of type cast operations, and you use routines to convert types to and from C routines. The Pascal-P6 compiler will automate all of that, including automated conversion  of C language headers to Pascaline. There are no cast operators because you don't need them. You call C routines using Pascaline regular calls, and those calls are automatically converted for you. No need to manually convert operands. Linux, Windows, Mac OS/X and the world speaks C, and Pascal-P6 integrates with the C language to an extent far above previous compilers, including FPC and Dplphi.
+
 ### Project Members:
 
 Scott Franco (admin)
