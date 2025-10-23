@@ -103,6 +103,10 @@ Q. How can you access C language routines in a language without C style typecast
 
 A. In other Pascal dialects, you are given a series of type cast operations, and you use routines to convert types to and from C routines. The Pascal-P6 compiler will automate all of that, including automated conversion  of C language headers to Pascaline. There are no cast operators because you don't need them. You call C routines using Pascaline regular calls, and those calls are automatically converted for you. No need to manually convert operands. Linux, Windows, Mac OS/X and the world speaks C, and Pascal-P6 integrates with the C language to an extent far above previous compilers, including FPC and Dplphi.
 
+Q. How old is Pascaline?
+
+A. I created my first Pascal compiler in 1980 (yes, years before Turbo Pascal). The language Pascaline dates from that time, with major advances in 1995 and 2010.
+
 ### Project Members:
 
 Scott Franco (admin)
