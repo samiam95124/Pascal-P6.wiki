@@ -107,7 +107,7 @@ Q. How old is Pascaline?
 
 A. I created my first Pascal compiler in 1980 (yes, years before Turbo Pascal). The language Pascaline dates from that time, with major advances in 1995 and 2010.
 
-Q. What is the Pascal-P6 implementation langauge?
+Q. What is the Pascal-P6 implementation language?
 
 A. Pascal-P6, and the entire Pascal-P series, is written in Pascal, with later Pascal-P6 adding extensions from Pascaline.
 
