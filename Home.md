@@ -121,7 +121,7 @@ A. Quite a bit, however, the main dependency is on the GAS or GCC assembler. Thi
 
 Q. Didn't overdependence on GCC toolset kill GPC? Why is Pascal-P6 different?
 
-A. GPC was dependent on the intermediate format of GCC, which is very complex and very dependent on GCC. Pascal does not use that, but rather the AMD64 assembly language. Also the major part of Pascal-P6 is written in Pascal-P6's own language, Pascaline.
+A. GPC was dependent on the intermediate format of GCC, which is very complex and very dependent on GCC. Pascal-P6 does not use that, but rather the AMD64 assembly language. Also the major part of Pascal-P6 is written in Pascal-P6's own language, Pascaline.
 
 ### Project Members:
 
