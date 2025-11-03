@@ -109,11 +109,19 @@ A. I created my first Pascal compiler in 1980 (yes, years before Turbo Pascal). 
 
 Q. What is the Pascal-P6 implementation language?
 
-A. Pascal-P6, and the entire Pascal-P series, is written in Pascal, with later Pascal-P6 adding extensions from Pascaline.
+A. Pascal-P6, and the entire Pascal-P series, is written in Pascal, with later Pascal-P6 adding extensions from Pascaline. There are considerable support sections in C, but an effort was made to use only the most common C standards, namely C89.
 
 Q. Will Pascal-P6 support other dialects? FPC or Delphi?
 
 A. In my opinion, GPC (GNU Pascal) was killed in part by trying to be everything to everyone, including supporting multiple dialects. The FPC and Delphi dialects are well covered by FPC and Delphi. The aim of those dialects was to combine Pascal with C. There is nothing wrong with that, but it is in opposition to type safety, and therefore in opposition to the ideas behind Pascal-P6 and Pascaline. The best advice I can give FPC and Delphi users is to use and enjoy FPC or Delphi.
+
+Q. How tied into the GNU/GCC toolset is Pascal-P6?
+
+A. Quite a bit, however, the main dependency is on the GAS or GCC assembler. This can be changed with moderate effort. Also clang is compatible at the assembly and C language level with GCC, and so that is an alternate toolset.
+
+Q. Didn't overdependence on GCC toolset kill GPC? Why is Pascal-P6 different?
+
+A. GPC was dependent on the intermediate format of GCC, which is very complex and very dependent on GCC. Pascal does not use that, but rather the AMD64 assembly language. Also the major part of Pascal-P6 is written in Pascal-P6's own language, Pascaline.
 
 ### Project Members:
 
