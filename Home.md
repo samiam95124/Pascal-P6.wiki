@@ -66,7 +66,6 @@ The procedure to distribute Pascal-P6 is to zip up a "release" with a new versio
 
 * Upgrade Pascal-P5, an ISO 7185 standard compiler, to fully implement Pascaline, an extended Pascal language.
 * Be a model of the implementation of a Pascaline compiler.
-* Have as few differences between Pascal-P6 and Pascal-P5 as possible.
 
 ### FAQs
 
