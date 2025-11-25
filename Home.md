@@ -50,11 +50,10 @@ In 2003, I created a new specification that used the existing language of IP Pas
 
 ### Implementation language of Pascal-P6
 
-P6 is implemented in ISO 7185 Pascal. How is that possible? Actually most of the mechanics of a lanuguage, the storage allocation, the data manipulation, have little to do with the implementation language. Its a long tradition to write a new, extended version of an old language using the old implementation. Pascal itself was extended in this way.
+Pascal-P6 is implemented in Pascaline with support libraries in ANSI C.
 
-The main issue with using an ISO 7185 compiler to create an extended compiler are the system calls, which typically center around the file management system. Its a basic operating system interface, and it can't be coded around. P6 handles that by using a series of "escape" routines for things like open file by name, seek in file, etc. In ISO 7185 mode, these are stub routines that just generate errors. However, in a non-ISO 7185 environment, they are filled out with the operations in terms of the host compiler. With A Pascaline compiler, they are filled out with Pascaline file operators.
+## What the repository contains
 
-What the repository contains
 This repository contains the working set of files for the Pascal-P6 project. It contains all files, including source for the compiler, scripts to build, run and test it, and a full set of tests.
 
 See the file "the_p6_compiler" in several document formats for all information on the project.
