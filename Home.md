@@ -123,7 +123,7 @@ A. GPC was dependent on the intermediate format of GCC, which is very complex an
 
 Q. Why Pascal (and not another language)?
 
-A. As the common quote goes "Pascal is a teaching language". Pascal was a very sparse language that relied on simple fixed rules, but was still very much in the Algol family (as is C and most other languages). I agree that original Pascal was not ready for professional programming tasks, but it actually made a better starting point than many other languages that resemble dumping grounds for language features. Original Pascal was also very type secure, a feature that only after decades gained wide appreciation.
+A. As the common quote goes "Pascal is a teaching language". Pascal was a very sparse language that relied on simple fixed rules, but was still very much in the Algol family (as is C and most other languages). I agree that original Pascal was not ready for professional programming tasks, but it actually made a better starting point than many other languages that resemble dumping grounds for language features. Original Pascal was also very type secure, a feature that only after decades gained wide appreciation. Another factor is that the original fixed allocation method of Pascal is a useful optimization technique even today, since it can create arrays with less overhead.
 
 Q. Why Pascal and not further languages from Niklaus Wirth (Modula, Oberon).
 
