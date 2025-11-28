@@ -121,6 +121,14 @@ Q. Didn't overdependence on GCC toolset kill GPC? Why is Pascal-P6 different?
 
 A. GPC was dependent on the intermediate format of GCC, which is very complex and very dependent on GCC. Pascal-P6 does not use that, but rather the AMD64 assembly language. Also the major part of Pascal-P6 is written in Pascal-P6's own language, Pascaline.
 
+Q. Why Pascal (and not another language)?
+
+A. As the common quote goes "Pascal is a teaching language". Pascal was a very sparse language that relied on simple fixed rules, but was still very much in the Algol family (as is C and most other languages). I agree that original Pascal was not ready for professional programming tasks, but it actually made a better starting point than many other languages that resemble dumping grounds for language features. Original Pascal was also very type secure, a feature that only after decades gained wide appreciation.
+
+Q. Why Pascal and not further languages from Niklaus Wirth (Modula, Oberon).
+
+A. As a working professional, I can't change languages as often as they arrive from designers. Niklaus Wirth designed a new language about every 10 years. Throwing everything out and starting over is a common feature and problem in the software profession. However, our profession relies on a wide library of existing stable programs. This is evidenced by the staying power of C from the 1970's to today. Pascal is a very good starting point for language extensions.
+
 ### Project Members:
 
 Scott Franco (admin)
