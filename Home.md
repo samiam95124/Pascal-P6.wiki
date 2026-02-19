@@ -1,3 +1,5 @@
+![Chess program running in Pascal-P6](chess_screenshot.png)
+
 ![](https://github.com/samiam95124/Pascal-P6/blob/master/doc/manuals.jpg)
 
 ### Pascal-P6 Open source/Public domain project
